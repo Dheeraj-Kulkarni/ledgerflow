@@ -1,0 +1,32 @@
+{
+  "name": "ledgerflow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "engines": {
+    "node": "26.13.1"
+  },
+  "scripts": {
+    "dev:web": "npm run start --workspace apps/web",
+    "dev:api": "npm run start:dev --workspace apps/api",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dheeraj-Kulkarni/ledgerflow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dheeraj-Kulkarni/ledgerflow/issues"
+  },
+  "homepage": "https://github.com/Dheeraj-Kulkarni/ledgerflow#readme"
+}
